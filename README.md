@@ -19,6 +19,7 @@ Die App bietet:
 
 **Demo Login:**
 
+- https://niko-cloud.web.app/
 - Username: `Max`
 - Password: `12MustermannMax45!.`
 

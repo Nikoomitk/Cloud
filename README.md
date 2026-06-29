@@ -22,6 +22,17 @@ Die App bietet:
 - Username: `Max`
 - Password: `12MustermannMax45!.`
 
+## Screenshots
+
+<p>
+  <img src="./Screenshots/home.png" width="300" alt="Home" />
+  <img src="./Screenshots/cloud.png" width="300" alt="Cloud" />
+  <img src="./Screenshots/cloud_file_input.png" width="300" alt="Cloud File Input" />
+  <img src="./Screenshots/cloud_text_input.png" width="300" alt="Cloud Text Input" />
+  <img src="./Screenshots/cloud_file_preview.png" width="300" alt="Cloud File Preview" />
+  <img src="./Screenshots/account.png" width="300" alt="Account" />
+</p>
+
 ## Inhalt
 
 1. [Features](#features)

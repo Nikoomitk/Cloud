@@ -1,0 +1,135 @@
+main.profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 0 3em 3em 3em;
+    width: 100%;
+    margin-left: 60px;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.profile .container.account-details .container-title {
+    color: var(--text-clr);
+    width: 100%;
+    display: flex;
+    text-align: start;
+    align-items: start;
+    font-weight: bold;
+    padding-bottom: 1em;
+
+    .edit-btn {
+        width: 48px;
+        height: 48px;
+        position: absolute;
+        right: 15px;
+        top: 15px;
+        background: transparent;
+        border: none;
+        border-radius: 2em;
+    }
+
+    .edit-btn:hover {
+        background-color: var(--hover-clr);
+    }
+}
+
+.profile .container.account-details {
+    /* Background Blur Effect */
+    background-color: transparent;
+    box-shadow: 0 4px 30px var(--blur-clr);
+    backdrop-filter: blur(5px);
+
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 1em;
+    padding: 1.5em;
+    border-radius: 1em;
+    margin-bottom: 3em;
+
+    .info-item {
+        width: 100%;
+        height: auto;
+        display: flex;
+        justify-content: space-between;
+        border-bottom: 1px solid var(--line-clr);
+        padding-bottom: 0.5em;
+    }
+
+    .info-item .label {
+        color: var(--sec-text-clr);
+        width: 30%;
+        display: flex;
+        text-align: start;
+        align-items: center;
+    }
+
+    .info-item .value {
+        flex: 1;
+        text-align: left;
+    }
+
+    .info-item .value-input {
+        flex: 1;
+        text-align: left;
+        border: none;
+        background: none;
+        border: 1px solid var(--line-clr);
+        border-radius: 0.3em;
+        font-size: var(--font-size);
+        color: var(--text-clr);
+        padding: 15px;
+    }
+
+    .info-item.password .password-inputs {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+    }
+
+    .interaction-container {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 2em;
+    }
+}
+
+.profile .no-content {
+    width: 100%;
+    text-align: center;
+}
+
+@media (max-width: 800px) {
+    main.profile {
+        margin-left: 0;
+        padding: 0 1em 60px 1em;
+    }
+}
+
+/* iPhone XR */
+/* @media (max-width: 450px) {
+    .container-box.profile {
+        width: 100%;
+    }
+
+    main.profile {
+        margin-left: 1em;
+        margin-right: 1em;
+        padding-bottom: 130px;
+
+        justify-content: unset;
+        margin-top: 10em;
+    }
+
+    .profile .container {
+        padding-left: 1em;
+        padding-right: 1em;
+    }
+} */

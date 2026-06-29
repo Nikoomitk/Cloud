@@ -1,0 +1,108 @@
+.modal-overlay.login {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.modal-box.login {
+    /* Background Blur Effect */
+    background-color: transparent;
+    box-shadow: 0 4px 30px var(--blur-clr);
+    backdrop-filter: blur(5px);
+
+    color: var(--text-clr);
+    border: 1px solid var(--line-clr);
+    border-radius: 1em;
+    width: 90%;
+    max-width: 550px;
+    padding: 2em;
+    position: relative;
+}
+
+.modal-close.login {
+    position: absolute;
+    top: 1em;
+    right: 1em;
+    background: transparent;
+    border: none;
+    font-size: 1.5em;
+    color: var(--text-clr);
+    cursor: pointer;
+}
+
+.dialog-body.login {
+    form {
+        width: 100%;
+        display: none;
+    }
+
+    form.active {
+        display: block;
+    }
+
+    .input-box {
+        width: 100%;
+        position: relative;
+        margin: 1em 0;
+    }
+
+    .button-container {
+        margin-top: 1.5em;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 1em;
+    }
+
+    .remember-forgot,
+    .terms {
+        font-size: 0.8em;
+        color: var(--text-clr);
+        display: flex;
+        justify-content: space-between;
+        margin-top: 1.5em;
+    }
+
+    .remember-forgot p,
+    .terms p {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        color: var(--text-clr);
+    }
+
+    .login-register {
+        display: flex;
+        justify-content: center;
+        margin-top: 1.5em;
+    }
+
+    .login-register p {
+        color: var(--text-clr);
+    }
+
+    .remember-forgot a,
+    .login-register p a {
+        text-decoration: none;
+        color: var(--text-clr);
+        font-weight: 700;
+        margin-left: 5px;
+    }
+
+    .remember-forgot a:hover,
+    .login-register p a:hover {
+        text-decoration: underline;
+    }
+
+    .loginErrorMessage {
+        color: var(--error-clr);
+        font-size: 0.9em;
+        margin-top: 0.5em;
+        text-align: center;
+    }
+}

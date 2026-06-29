@@ -1,0 +1,31 @@
+input.default {
+    background: transparent;
+    outline: none;
+    border: 2px solid var(--line-clr);
+    border-radius: 2em;
+    font-size: var(--font-size);
+    color: var(--text-clr);
+    padding: 15px;
+    box-sizing: border-box;
+    white-space: nowrap;
+}
+
+input.default.small {
+    width: 20em;
+}
+
+input.default.medium {
+    width: 30em;
+}
+
+input.default.large {
+    width: 100%;
+}
+
+input::placeholder {
+    color: var(--sec-text-clr);
+}
+
+input:hover {
+    box-shadow: 0px 2px 4px var(--line-clr);
+}

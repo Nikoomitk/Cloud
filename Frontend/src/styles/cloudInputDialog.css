@@ -1,0 +1,199 @@
+.modal-overlay.note-input {
+    position: fixed;
+    inset: 0;
+    background-color: var(--shadow-clr);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.modal-box.note-input {
+    color: var(--text-clr);
+    border: 1px solid var(--line-clr);
+    border-radius: 1em;
+    width: 90%;
+    max-width: 600px;
+    padding: 2em;
+    position: relative;
+
+    /* Background Blur Effect */
+    background-color: transparent;
+    box-shadow: 0 4px 30px var(--blur-clr);
+    backdrop-filter: blur(5px);
+}
+
+.modal-close.note-input {
+    position: absolute;
+    top: 1em;
+    right: 1em;
+    background: transparent;
+    border: none;
+    font-size: 1.5em;
+    color: var(--text-clr);
+    cursor: pointer;
+}
+
+/* Header */
+.dialog-header.note-input {
+    display: flex;
+    height: 50px;
+    margin-top: 1em;
+    justify-content: center;
+    gap: 20px;
+
+    .note-tab {
+        display: flex;
+        width: 10em;
+        font-size: var(--font-size);
+        font-weight: bold;
+        color: var(--text-clr);
+        border-radius: 1em;
+        border: none;
+        outline: none;
+        cursor: pointer;
+        background: none;
+        background-color: var(--base-clr);
+        justify-content: center;
+        align-items: center;
+    }
+
+    .note-tab:hover {
+        background-color: var(--hover-clr);
+    }
+
+    .note-tab.active {
+        border: 1px solid var(--marker-clr);
+    }
+}
+
+/* Body */
+.dialog-body.note-input {
+    padding: 20px;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .note-text-container {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-top: 1em;
+        gap: 10px;
+
+        .note-textarea {
+            width: 100%;
+            resize: vertical;
+            min-height: 64px;
+            max-height: 400px;
+            height: 100px;
+
+            padding: 1em;
+            color: var(--text-clr);
+            font-size: var(--font-size);
+            background: none;
+            border: 1px solid var(--line-clr);
+            border-radius: 1em;
+            outline: none;
+        }
+
+        .custom-button {
+            margin-top: 1em;
+        }
+    }
+
+    .note-file-container {
+        text-align: center;
+        color: #666;
+        font-size: 14px;
+        margin-top: 1em;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        .drop-zone {
+            border: 2px dashed var(--line-clr);
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            cursor: pointer;
+            transition: 0.3s;
+            border-color: var(--line-clr);
+        }
+
+        .drop-zone.active {
+            background: var(--hover-clr);
+            border-color: var(--text-clr);
+        }
+
+        .drop-zone p {
+            color: var(--sec-text-clr);
+            margin: 10px 0;
+        }
+
+        .drop-zone label {
+            color: var(--text-clr);
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .drop-zone label:hover {
+            text-decoration: underline;
+        }
+
+        .drop-zone svg {
+            color: var(--text-clr);
+            size: 20em;
+        }
+
+        .file-info {
+            padding: 10px;
+            border: 2px solid var(--line-clr);
+            border-radius: 5px;
+            margin-top: 10px;
+
+            .file-info-list {
+                list-style: none;
+                text-align: left;
+            }
+
+            .file-info-list li button {
+                margin-left: 10px;
+                text-align: right;
+                background: transparent;
+                border: none;
+                color: var(--text-clr);
+                font-weight: bold;
+                cursor: pointer;
+            }
+        }
+
+        .progress-bar {
+            margin-top: 1em;
+
+            .progress {
+                width: 100%;
+                height: 8px;
+                border-radius: 5px;
+            }
+        }
+
+        .custom-button {
+            margin-top: 1em;
+        }
+
+        .success {
+            margin-top: 1em;
+            color: var(--sucess-clr);
+            font-weight: bold;
+        }
+
+        .error {
+            color: var(--error-clr);
+            font-weight: bold;
+        }
+    }
+}

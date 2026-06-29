@@ -1,0 +1,48 @@
+.modal-overlay.file-player {
+    position: fixed;
+    inset: 0;
+    background-color: var(--shadow-clr);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.modal-close.file-player {
+    position: absolute;
+    top: 1em;
+    right: 1em;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: var(--accent-clr);
+    border: none;
+    font-size: 1.5em;
+    color: var(--text-clr);
+    cursor: pointer;
+}
+
+.modal-close.file-player:hover {
+    background-color: var(--hover-clr);
+}
+
+.modal-box.file-player {
+    max-width: 80%;
+    background-color: var(--base-clr);
+    color: var(--text-clr);
+    border: 2px solid var(--line-clr);
+    border-radius: 1em;
+    position: relative;
+
+    .file-player-media {
+        max-width: 100%;
+        height: auto;
+        border-radius: 1em;
+        display: block;
+        margin: 0 auto;
+
+        max-height: 70vh; /* verhindert, dass es zu groß wird */
+        object-fit: contain;
+    }
+}

@@ -1,0 +1,15 @@
+{
+	"projects": {
+		"default": "website-6e645"
+	},
+	"targets": {
+		"website-6e645": {
+			"hosting": {
+				"cloud": [
+					"niko-cloud"
+				]
+			}
+		}
+	},
+	"etags": {}
+}

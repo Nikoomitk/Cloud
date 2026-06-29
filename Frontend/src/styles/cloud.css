@@ -1,0 +1,297 @@
+main.cloud {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 0 3em 3em 3em;
+    width: 100%;
+    margin-left: 60px;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Cloud Container Box */
+.cloud .container-box {
+    width: 100%;
+    overflow-x: hidden;
+    box-sizing: border-box;
+    border: 1px solid var(--line-clr);
+    border-radius: 1em;
+    padding: 1em 2em 2em 2em;
+
+    min-height: calc(100vh - 15em);
+    overflow: visible;
+
+    /* Background Blur Effect */
+    background-color: transparent;
+    box-shadow: 0 4px 30px var(--blur-clr);
+    backdrop-filter: blur(5px);
+}
+
+/* Cloud Toolbar  */
+.cloud .container-box .interaction-container {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 1em;
+    border-bottom: 1px solid var(--line-clr);
+
+    .group1,
+    .group2 {
+        display: flex;
+        gap: 0.5em;
+        position: relative;
+
+        button {
+            background-color: transparent;
+            border: none;
+            border-radius: 0.5em;
+            cursor: pointer;
+            height: 48px;
+            width: 48px;
+        }
+
+        button svg {
+            fill: var(--text-clr);
+        }
+
+        button:hover {
+            background-color: var(--hover-clr);
+            /* transform: scale(1.2);
+            transition: 0.4s; */
+        }
+    }
+}
+
+/* Dropdown menu */
+.cloud .container-box .interaction-container .dropdown-menu,
+.cloud .container-box .note-list .note-item .dropdown-menu {
+    position: absolute;
+    z-index: 300;
+    right: 0;
+    top: 100%;
+    background-color: var(--base-clr);
+    border-radius: 8px;
+    padding: 0.5em;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4em;
+    min-width: 120px;
+    box-shadow: 0 8px 12px var(--shadow-clr);
+    animation: slideDown 0.3s ease forwards;
+
+    button {
+        width: 100%;
+        height: auto;
+        background: none;
+        border: none;
+        padding: 0.5em;
+        color: var(--text-clr);
+        /* text-align: center; */
+        text-align: left;
+        font-size: 0.95em;
+        border-radius: 6px;
+        transition: background-color 0.2s ease;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: var(--hover-clr);
+    }
+}
+
+/* Note list */
+.cloud .container-box .note-list {
+    margin-top: 1.5em;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+
+    .note-item {
+        display: flex;
+        width: 100%;
+
+        min-height: 64px;
+        height: auto;
+        align-items: center;
+
+        box-sizing: border-box;
+        margin-top: 0.3em;
+        position: relative;
+    }
+
+    .note-item.active {
+        transform: scale(1.02);
+        z-index: 200;
+    }
+
+    .note-item:hover {
+        transform: scale(1.02);
+        transition: 0.4s;
+    }
+
+    .empty-list {
+        margin-top: 2em;
+        text-align: center;
+        color: var(--sec-text-clr);
+        font-size: 1.2em;
+    }
+}
+
+/* Content Textfield */
+.cloud .container-box .note-list .note-item {
+    .note-content {
+        flex: 1 1 100%;
+        border: 2px solid var(--line-clr);
+        border-radius: 0.3em;
+        font-size: var(--font-size);
+        color: var(--text-clr);
+        padding: 15px;
+        padding-right: 70px;
+
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .note-content.file {
+        cursor: pointer;
+    }
+}
+
+/* Edit Content Textfield */
+.cloud .container-box .note-list .note-item .note-edit-container {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+    transform: scale(1.04);
+
+    .note-content.edit-mode {
+        z-index: 250;
+        resize: vertical;
+        min-height: 64px;
+        max-height: 400px;
+        background-color: transparent;
+        border: 2px solid var(--marker-clr);
+        margin: 0.5em 0 0.5em 0;
+
+        padding: 15px;
+        white-space: unset;
+        overflow: unset;
+        text-overflow: unset;
+    }
+
+    .note-edit-buttons {
+        position: absolute;
+        top: 0px;
+        right: 35px;
+        background-color: transparent;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 0.5em;
+        z-index: 400;
+
+        .edit-save-btn,
+        .edit-cancel-btn {
+            color: var(--text-clr);
+            background-color: var(--base-clr);
+            border: 1px solid var(--line-clr);
+            border-radius: 0.4em;
+            padding: 4px 10px;
+            cursor: pointer;
+            font-size: 0.7em;
+            transition: background-color 0.2s ease;
+        }
+
+        .edit-save-btn:hover,
+        .edit-cancel-btn:hover {
+            background-color: var(--hover-clr);
+        }
+    }
+}
+/* global Textarea rule  */
+textarea:focus {
+    outline: none;
+}
+
+/* Note Options & Menu */
+.cloud .container-box .note-list {
+    .note-item .note-options-btn {
+        position: absolute;
+        right: 12px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+
+        background: transparent;
+        border: none;
+        opacity: 0;
+        visibility: hidden;
+        cursor: pointer;
+        transition: opacity 0.2s ease;
+        font-size: 2em;
+        color: var(--text-clr);
+    }
+
+    .note-item .note-options-btn.active {
+        opacity: 1;
+        visibility: visible;
+        transition: opacity 0.2s ease;
+        background-color: var(--accent-clr);
+    }
+
+    .note-item .dropdown-menu.note-options {
+        right: 12px;
+        top: 50px;
+    }
+
+    .note-item:hover .note-options-btn {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .note-item:hover .note-options-btn:hover {
+        background-color: var(--accent-clr);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 800px) {
+    main.cloud {
+        margin-left: 0;
+        padding: 0 1em 120px 1em;
+    }
+}
+
+/* iPhone XR */
+/* @media (max-width: 450px) {
+    main.cloud {
+        margin-left: 1em;
+        margin-right: 1em;
+        padding: 0 1em 120px 1em;
+    }
+
+    /* .storage .notes-container {
+        padding: 1em;
+    } */
+
+/* .storage .notes-container .note-list .note-item {
+        .edit-note {
+            width: 20%;
+            display: flex;
+            justify-content: center;
+        }
+
+        button {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        p {
+            width: 80%;
+        }
+    }
+} */

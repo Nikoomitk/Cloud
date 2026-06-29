@@ -1,0 +1,19 @@
+.error-fallback {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    padding: 0 3em 3em 3em;
+    min-height: 100vh;
+    overflow-x: hidden;
+
+    /* .error-message {
+    } */
+
+    .custom-button {
+        display: flex;
+        justify-content: center;
+        margin-top: 3em;
+    }
+}

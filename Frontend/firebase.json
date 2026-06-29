@@ -1,0 +1,18 @@
+{
+	"hosting": {
+		"target": "cloud",
+		"public": "dist",
+		"predeploy": ["npm ci", "npm run build"],
+		"ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+		"rewrites": [
+			{
+				"source": "/api/**",
+				"run": {
+					"serviceId": "api-cloud",
+					"region": "europe-west1"
+				}
+			},
+			{ "source": "**", "destination": "/index.html" }
+		]
+	}
+}

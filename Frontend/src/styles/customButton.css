@@ -1,0 +1,50 @@
+/* From Uiverse.io by kamehame-ha */
+.custom-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 15px;
+    /* gap: 15px; */
+    background-color: var(--btn-clr);
+    outline: 3px var(--btn-clr) solid;
+    outline-offset: -3px;
+    border-radius: 2em;
+    border: none;
+    cursor: pointer;
+    transition: 400ms;
+}
+
+.custom-button.small {
+    width: 10em;
+}
+
+.custom-button.medium {
+    width: 20em;
+}
+
+.custom-button.large {
+    width: 100%;
+}
+
+.custom-button .content {
+    color: var(--text-clr);
+    font-weight: 700;
+    font-size: var(--font-size);
+    transition: 400ms;
+}
+
+.custom-button svg path {
+    transition: 400ms;
+}
+
+.custom-button:hover {
+    background-color: transparent;
+}
+
+.custom-button:hover .content {
+    color: var(--btn-clr);
+}
+
+/* .button:hover svg path {
+    fill: #007acc;
+} */

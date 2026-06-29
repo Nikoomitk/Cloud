@@ -1,4 +1,6 @@
-# Full Stack Projekt
+# Cloud-Storage Projekt
+
+Das ist eine private Cloud-/Notiz-Web-App. Also ungefähr: ein kleines eigenes Google-Drive-/Notizen-System. Nutzer können sich einloggen, Notizen erstellen, Dateien hochladen, Dateien verwalten und Medien wie Audio/Video streamen.
 
 Ein vollständiges **MERN** Full-Stack-Projekt bestehend aus:
 
@@ -14,6 +16,11 @@ Die App bietet:
 - Anzeigen gespeicherter Dateien im integrierten File-Player
 - Benutzerprofil, Speicherverbrauch, Rollen-System
 - Umfangreiches Error-Handling und Validierung
+
+**Demo Login:**
+
+- Username: `Max`
+- Password: `12MustermannMax45!.`
 
 ## Inhalt
 
